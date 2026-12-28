@@ -1,0 +1,322 @@
+body {
+    background-color: #ffe4e1;
+}
+h1 {
+    text-align: center;
+    color: rgb(177, 6, 6);
+
+}
+
+.sommaire-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px; 
+
+}
+
+.sommaire {
+    display: block;
+    width: fit-content;
+    padding: 10px 150px;
+    font-size: 20px;
+    margin: 10px auto;
+    background-color: #87CEEB;
+    color: #000000;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+
+
+
+
+.tokyo-colonnes {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+    margin-right: 150px;
+
+    align-items: flex-start;
+}
+
+
+.tokyo-gauche, .tokyo-droite {
+    flex: 1;
+}
+
+
+.tokyo-gauche {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tokyo-gauche h3 {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.tokyo-gauche ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 0 auto;
+    max-width: 200px;
+}
+
+.tokyo-gauche li {
+    margin-bottom: 10px;
+}
+
+
+.tokyo-droite table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tokyo-droite th, .tokyo-droite td {
+    border: 1px solid #000000;
+    padding: 8px 10px;
+}
+
+.tokyo-droite th {
+    background-color: #4F7942;
+}
+
+.tokyo-droite caption {
+    caption-side: top;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+
+
+
+.kyoto-colonnes {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+    margin-right: 150px;
+
+    align-items: flex-start;
+}
+
+
+.kyoto-gauche, .kyoto-droite {
+    flex: 1;
+}
+
+
+.kyoto-gauche {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.kyoto-gauche h3 {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.kyoto-gauche ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 0 auto;
+    max-width: 200px;
+}
+
+.kyoto-gauche li {
+    margin-bottom: 10px;
+}
+
+
+.kyoto-droite table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.kyoto-droite th, .kyoto-droite td {
+    border: 1px solid #000000;
+    padding: 8px 10px;
+}
+
+.kyoto-droite th {
+    background-color: #4F7942;
+}
+
+.kyoto-droite caption {
+    caption-side: top;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+
+
+
+
+
+
+
+
+
+.osaka-colonnes {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+    margin-right: 150px;
+
+    align-items: flex-start;
+}
+
+
+.osaka-gauche, .osaka-droite {
+    flex: 1;
+}
+
+
+.osaka-gauche {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.osaka-gauche h3 {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.osaka-gauche ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin: 0 auto;
+    max-width: 200px;
+}
+
+.osaka-gauche li {
+    margin-bottom: 10px;
+}
+
+
+.osaka-droite table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.osaka-droite th, .osaka-droite td {
+    border: 1px solid #000000;
+    padding: 8px 10px;
+}
+
+.osaka-droite th {
+    background-color: #4F7942;
+}
+
+.osaka-droite caption {
+    caption-side: top;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+
+
+
+
+
+h2 {
+    color: #34495e ;
+    text-align: center;
+}
+
+h3 {
+    color:#7b241c;
+    text-align: center;
+}
+h5 {
+    text-align: center;
+}
+
+.p1 {
+    text-align: justify;
+    max-width: 800px;
+    margin: 0 auto 20px;     
+}
+
+.p2 {
+    text-align: left;
+}
+
+.bulle {
+    background-color: #87CEEB;
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 25px;
+    display: inline-block;
+    border: 1px solid #ccc ;
+    font-weight: bold;
+}
+
+.bulle1 {
+    background-color: #ffffff;
+    color: #333;
+    padding: 10px 500px;
+    border-radius: 25px;
+    display: block; 
+    border: 1px solid #ccc;
+    font-weight: bold;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.bulle2 {
+    background-color: #E0D27A;
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 25px;
+    display: inline-block;
+    border: 1px solid #ccc ;
+    font-weight: bold;
+}
+
+
+.image-style {
+    width: 1000px;
+    height: auto;
+    border-radius: 10px;
+    display: block; 
+    margin: 20px auto; 
+    object-fit: cover;  
+}
+
+
+.lien-carte {
+    text-align: center;
+}
+
+.lien-carte a {
+    text-decoration: none;
+    color: #f2994a;
+    font-weight: bold;
+}
+
+
+mark {
+  background-color: #4F7942;
+}
+
+button {
+    background-color: #E63946;
+    border-radius: 5px;
+    border : 2px solid black; 
+    padding: 5px 10px;
+    cursor : pointer;
+}
